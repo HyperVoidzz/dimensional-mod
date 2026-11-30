@@ -1,0 +1,10 @@
+{
+  "display": {
+    "icon": {"item": "dimensional:terminal"},
+    "title": {"translate": "advancement.dimensional.my_rules.title"},
+    "description": {"translate": "advancement.dimensional.my_rules.desc"},
+    "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+    "frame": "task", "show_toast": true, "announce_to_chat": true, "hidden": false
+  },
+  "criteria": {"created": {"trigger": "minecraft:impossible"}}
+}

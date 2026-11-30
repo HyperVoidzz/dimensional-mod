@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["EOE", "NDN", "EOE"],
+  "key": {
+    "E": {"item": "minecraft:emerald_block"},
+    "O": {"item": "minecraft:crying_obsidian"},
+    "N": {"item": "minecraft:nether_star"},
+    "D": {"item": "minecraft:diamond_block"}
+  },
+  "result": {"item": "dimensional:terminal", "count": 1}
+}
